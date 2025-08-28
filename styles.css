@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+.fondo{
+    background-image: url("https://cdn-blog.superprof.com/blog_co/wp-content/uploads/2019/10/3o7TKA6wDLlZJcE8OA.gif");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    /*calculado el ancho y el alto de la iamgen*/
+    width: calc(100vw + 60px); /*vh = altura y vw = ancho*/
+    height: calc(100vh + 60px);
+    top: -30px;
+    left: -30px;
+    z-index: -1; /*manda atras de los elementos*/
+    filter: blur(0px); /*0 significa ningun desenfoque el elemento se vera nitido*/
+}
+
+.carga{
+    color: white;
+    font-size: 60px;
+    text-shadow: 2px 2px black;
+}
